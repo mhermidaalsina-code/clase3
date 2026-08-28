@@ -1,0 +1,30 @@
+import random
+import string
+class Cuenta Bancaria:
+  nombreBanco= "Banco General"
+  def __init__(self, nombre, saldo):
+    self.nombre = nombre
+    self.saldo = saldo
+    self.clave = self.clave_cuenta()
+  def depositar(self,valor):
+    if check_value(valor):
+      self.saldo += valor
+    else: 
+      Return "Cantidad no validad"
+  def extraer(self, monto):
+    if check_value(valor):
+      if monto <= self.saldo:
+        return (saldo - monto)
+      else:
+        print("Saldo insuficiente")
+      
+
+  @staticmethod
+  def clave_cuenta():
+    return ''.join(random.choices(string.asciiletters , k = 5)) 
+  @staticmethod 
+  def check_value(value):
+    if not isinstance(value, (float,int)) and value>0:
+      print("El valor debe ser positivo)
+    else: 
+      return value
